@@ -4,7 +4,7 @@ A themed, real-time to-do list built with React and Firebase. Tasks sync instant
 
 This is the **frontend** repo. Login and session handling live in a separate PHP/MySQL backend: (https://github.com/Nathangotopps/todolist-backend).
 
-**Live demo:** start at https://yoyin-todo.xo.je and click "Try as Anonymous Guest" to look around without signing up.
+**Live demo:** **LINK PULLED DUE TO MINOR SECURITY FIXES** and click "Try as Anonymous Guest" to look around without signing up.
 The React app itself is hosted at https://todolist-frontend-l46h.vercel.app (it needs a login token from the backend, so open it from the demo above).
 
 ### Known limitations
